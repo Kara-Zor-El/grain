@@ -34,7 +34,7 @@ let process =
     (
       ~id: Protocol.message_id,
       ~compiled_code: Hashtbl.t(Protocol.uri, Lsp_types.code),
-      ~documents: Hashtbl.t(Protocol.uri, string),
+      ~documents: Hashtbl.t(Protocol.uri, Document.t),
       params: RequestParams.t,
     ) => {
   switch (Hashtbl.find_opt(documents, params.text_document.uri)) {
@@ -48,8 +48,8 @@ let process =
           ++ Utils.uri_to_filename(params.text_document.uri),
       },
     )
-  | Some(compiled_code) =>
-    switch (Fmt.parse_source(compiled_code)) {
+  | Some(doc) =>
+    switch (Fmt.parse_source(Document.text(doc))) {
     | Ok((parsed_program, lines, eol)) =>
       // I'm pretty sure this code path can raise errors. We should change these to Results
       try({

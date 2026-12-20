@@ -23,22 +23,22 @@ let process = msg => {
   | Initialize(id, params) =>
     Trace.log("initializing");
     is_initialized := true;
-    Initialize.process(~id, ~compiled_code, ~documents, params);
+    Initialize.process(~id, ~compiled_code, params);
     Reading;
   | TextDocumentHover(id, params) when is_initialized^ =>
-    Hover.process(~id, ~compiled_code, ~documents, params);
+    Hover.process(~id, ~compiled_code, params);
     Reading;
   | TextDocumentInlayHint(id, params) when is_initialized^ =>
-    Inlayhint.process(~id, ~compiled_code, ~documents, params);
+    Inlayhint.process(~id, ~compiled_code, params);
     Reading;
   | TextDocumentSymbol(id, params) when is_initialized^ =>
-    Symbol.process(~id, ~compiled_code, ~documents, params);
+    Symbol.process(~id, ~compiled_code, params);
     Reading;
   | TextDocumentCodeLens(id, params) when is_initialized^ =>
-    Lenses.process(~id, ~compiled_code, ~documents, params);
+    Lenses.process(~id, ~compiled_code, params);
     Reading;
   | Shutdown(id, params) when is_initialized^ =>
-    Shutdown.process(~id, ~compiled_code, ~documents, params);
+    Shutdown.process(~id, ~compiled_code, params);
     is_shutting_down := true;
     Reading;
   | Exit(_) when is_shutting_down^ => Break
@@ -56,10 +56,10 @@ let process = msg => {
     Formatting.process(~id, ~compiled_code, ~documents, params);
     Reading;
   | Goto(id, goto_request_type, params) when is_initialized^ =>
-    Goto.process(~id, ~compiled_code, ~documents, goto_request_type, params);
+    Goto.process(~id, ~compiled_code, goto_request_type, params);
     Reading;
   | CodeAction(id, params) when is_initialized^ =>
-    Code_action.process(~id, ~compiled_code, ~documents, params);
+    Code_action.process(~id, ~compiled_code, params);
     Reading;
   | SetTrace(trace_value) =>
     Trace.set_level(trace_value);

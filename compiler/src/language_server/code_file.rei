@@ -14,7 +14,7 @@ module DidOpen: {
     (
       ~uri: Protocol.uri,
       ~compiled_code: Hashtbl.t(Protocol.uri, Lsp_types.code),
-      ~documents: Hashtbl.t(Protocol.uri, string),
+      ~documents: Hashtbl.t(Protocol.uri, Document.t),
       RequestParams.t
     ) =>
     unit;
@@ -38,7 +38,7 @@ module DidChange: {
     (
       ~uri: Protocol.uri,
       ~compiled_code: Hashtbl.t(Protocol.uri, Lsp_types.code),
-      ~documents: Hashtbl.t(Protocol.uri, string),
+      ~documents: Hashtbl.t(Protocol.uri, Document.t),
       RequestParams.t
     ) =>
     unit;
@@ -58,7 +58,7 @@ module DidClose: {
     (
       ~uri: Protocol.uri,
       ~compiled_code: Hashtbl.t(Protocol.uri, Lsp_types.code),
-      ~documents: Hashtbl.t(Protocol.uri, string),
+      ~documents: Hashtbl.t(Protocol.uri, Document.t),
       RequestParams.t
     ) =>
     unit;

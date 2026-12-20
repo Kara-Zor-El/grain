@@ -122,7 +122,7 @@ module ResponseResult = {
 
   let capabilities = encoding => {
     document_formatting_provider: true,
-    text_document_sync: Full,
+    text_document_sync: Incremental,
     hover_provider: true,
     definition_provider: true,
     type_definition_provider: true,
@@ -170,7 +170,6 @@ let process =
     (
       ~id: Protocol.message_id,
       ~compiled_code: Hashtbl.t(Protocol.uri, Lsp_types.code),
-      ~documents: Hashtbl.t(Protocol.uri, string),
       params: RequestParams.t,
     ) => {
   let (definition_ls, type_definition_ls) =
