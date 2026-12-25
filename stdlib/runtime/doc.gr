@@ -626,7 +626,7 @@ provide module Engine {
    * This is an extremely unsafe optimization instead of using `None` or a closure for the fit continuation,
    * we cast a void value to a function and check if that value is the default to determine if we need to
    * call the continuation, this saves us a lot of performance and some size, but if defaultFitContinuation
-   * were to ever be called in it's default state it would cause a crash.
+   * were to ever be called in its default state it would cause a crash.
    */
   @unsafe
   let defaultFitContinuation = magic(void): LayoutNode => WasmI32

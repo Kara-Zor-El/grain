@@ -317,6 +317,7 @@ No other changes yet.
 encodedLength: (encoding: Encoding, char: Char) => Number
 ```
 
+TODO: Does this actually return the byte count for UTF-16/32?
 Returns the byte count of a character if encoded in the given encoding.
 
 Parameters:
@@ -650,7 +651,7 @@ assert !Char.Ascii.isDigit('a')
 isAlpha: (char: Char) => Bool
 ```
 
-Checks if the character is an ASCII alphabetical character.
+Checks if the character is an alphabetical character.
 
 Parameters:
 
@@ -745,19 +746,19 @@ Returns:
 Examples:
 
 ```grain
-assert Char.isWhitespace('\t')
+assert Char.Ascii.isWhitespace('\t')
 ```
 
 ```grain
-assert Char.isWhitespace('\n')
+assert Char.Ascii.isWhitespace('\n')
 ```
 
 ```grain
-assert !Char.isWhitespace('1')
+assert !Char.Ascii.isWhitespace('1')
 ```
 
 ```grain
-assert !Char.isWhitespace('a')
+assert !Char.Ascii.isWhitespace('a')
 ```
 
 #### Char.Ascii.**isPunctuation**

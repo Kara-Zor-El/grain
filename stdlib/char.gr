@@ -110,7 +110,7 @@ provide let fromCode = (usv: Number) => {
 provide let succ = char => {
   let codePoint = code(char)
   if (codePoint == max) {
-    fail "no valid Unicode scalar value past U+10FFF"
+    fail "no valid Unicode scalar value past U+10FFFF"
   } else if (codePoint == 0xD7FF) {
     fromCode(0xE000)
   } else {
@@ -174,6 +174,7 @@ provide enum Encoding {
 }
 
 /**
+ * TODO: Does this actually return the byte count for UTF-16/32?
  * Returns the byte count of a character if encoded in the given encoding.
  *
  * @param encoding: The encoding to check
@@ -351,7 +352,7 @@ provide module Ascii {
   provide let isDigit = char => char >= '0' && char <= '9'
 
   /**
-   * Checks if the character is an ASCII alphabetical character.
+   * Checks if the character is an alphabetical character.
    *
    * @param char: The character to check
    * @returns `true` if the character is an ASCII alphabetical or `false` otherwise
@@ -386,10 +387,10 @@ provide module Ascii {
    * @param char: The character to check
    * @returns `true` if the character is an ASCII whitespace character or `false` otherwise
    *
-   * @example assert Char.isWhitespace('\t')
-   * @example assert Char.isWhitespace('\n')
-   * @example assert !Char.isWhitespace('1')
-   * @example assert !Char.isWhitespace('a')
+   * @example assert Char.Ascii.isWhitespace('\t')
+   * @example assert Char.Ascii.isWhitespace('\n')
+   * @example assert !Char.Ascii.isWhitespace('1')
+   * @example assert !Char.Ascii.isWhitespace('a')
    *
    * @since v0.7.0
    */

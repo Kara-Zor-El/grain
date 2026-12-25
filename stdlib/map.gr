@@ -234,7 +234,7 @@ let rec removeInBucket = (key, node) => {
 }
 
 /**
- * Removes the given key from the map, which also removes the value. If the key pair doesn't exist, nothing happens.
+ * Removes the given key from the map, which also removes the value. If the key doesn't exist, nothing happens.
  *
  * @param key: The key to remove
  * @param map: The map to update
@@ -500,7 +500,7 @@ provide let reject = (fn, map) => {
 }
 
 /**
- * Provides data representing the internal state state of the map.
+ * Provides data representing the internal state of the map.
  *
  * @param map: The map to inspect
  * @returns The internal state of the map

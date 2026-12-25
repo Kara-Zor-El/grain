@@ -1,4 +1,4 @@
-/** A low level resizeable array implementation. */
+/** A low level resizable array implementation. */
 @noPervasives
 module Vector
 
@@ -9,7 +9,7 @@ from "@runtime/unsafe/dataStructures" include DataStructures as DS
 
 primitive (is) = "@is"
 
-/** A resizeable array. */
+/** A resizable array. */
 abstract record Vector<a> {
   mut size: Number,
   mut data: WasmArrayRef.WasmArrayRef,
@@ -56,7 +56,7 @@ provide let push = (vector: Vector<a>, value: a) => {
 /**
  * Removes the last element from the vector.
  *
- * This function does not do a bounds check, it is the callers responsibility
+ * This function does not do a bounds check, it is the caller's responsibility
  * to ensure the vector is not empty before calling this function.
  *
  * @param vector: The Vector to pop from

@@ -103,7 +103,7 @@ No other changes yet.
 reinterpretFloat64: (value: Float64) => Uint64
 ```
 
-Interprets a Float64 as an Uint64.
+Interprets a Float64 as a Uint64.
 
 Parameters:
 
@@ -113,9 +113,9 @@ Parameters:
 
 Returns:
 
-| type     | description                          |
-| -------- | ------------------------------------ |
-| `Uint64` | The Float64 interpreted as an Uint64 |
+| type     | description                         |
+| -------- | ----------------------------------- |
+| `Uint64` | The Float64 interpreted as a Uint64 |
 
 Examples:
 

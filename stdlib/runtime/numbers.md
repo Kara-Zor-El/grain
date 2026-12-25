@@ -402,7 +402,7 @@ Returns:
 (>>>): (value: Number, amount: Number) => Number
 ```
 
-Shifts the bits of the value right by the given number of bits, preserving the sign bit.
+Shifts the bits of the value right by the given number of bits.
 
 Parameters:
 
@@ -539,7 +539,7 @@ Returns:
 (>>): (value: Number, amount: Number) => Number
 ```
 
-Shifts the bits of the value right by the given number of bits.
+Shifts the bits of the value right by the given number of bits, preserving the sign bit.
 
 Parameters:
 

@@ -75,10 +75,10 @@ provide let fromInt32 = (number: Int32) => {
 }
 
 /**
- * Interprets a Float32 as an Uint32.
+ * Interprets a Float32 as a Uint32.
  *
  * @param value: The value to convert
- * @returns The Float32 interpreted as an Uint32
+ * @returns The Float32 interpreted as a Uint32
  *
  * @example assert Uint32.reinterpretFloat32(1.0f) == 1065353216ul
  * @example assert Uint32.reinterpretFloat32(-1.0f) == 3212836864ul

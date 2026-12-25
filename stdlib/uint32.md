@@ -103,7 +103,7 @@ No other changes yet.
 reinterpretFloat32: (value: Float32) => Uint32
 ```
 
-Interprets a Float32 as an Uint32.
+Interprets a Float32 as a Uint32.
 
 Parameters:
 
@@ -113,9 +113,9 @@ Parameters:
 
 Returns:
 
-| type     | description                          |
-| -------- | ------------------------------------ |
-| `Uint32` | The Float32 interpreted as an Uint32 |
+| type     | description                         |
+| -------- | ----------------------------------- |
+| `Uint32` | The Float32 interpreted as a Uint32 |
 
 Examples:
 

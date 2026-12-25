@@ -165,7 +165,7 @@ No other changes yet.
 remove: (key: a, map: Map<a, b>) => Void
 ```
 
-Removes the given key from the map, which also removes the value. If the key pair doesn't exist, nothing happens.
+Removes the given key from the map, which also removes the value. If the key doesn't exist, nothing happens.
 
 Parameters:
 
@@ -526,7 +526,7 @@ Parameters:
 getInternalStats: (map: Map<a, b>) => InternalMapStats
 ```
 
-Provides data representing the internal state state of the map.
+Provides data representing the internal state of the map.
 
 Parameters:
 

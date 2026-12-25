@@ -178,7 +178,7 @@ provide exception Failure(String)
 provide exception InvalidArgument(String)
 
 /**
- * Throw an exception. Currently, exceptions cannot be caught and will crash your program.
+ * Throws an exception. Currently, exceptions cannot be caught and will crash your program.
  *
  * @param exn: The exception to be thrown
  * @returns Anything and nothing—your program won't continue past a throw

@@ -14,7 +14,7 @@ Json.parse("{\"currency\":\"€\",\"price\":99.99}")
 
 ```grain
 print(
-  toString(
+  Json.toString(
     format=Pretty,
     JsonObject([("currency", JsonString("€")), ("price", JsonNumber(99.9))])
   )
@@ -411,6 +411,7 @@ Custom{
 }
 ```
 
+TODO: Can we have trailing commas?
 ```json
 {
   "currency": "€",
@@ -521,7 +522,7 @@ Custom{
 }
 ```
 
-Allows for fined grained control of the formatting output.
+Allows for fine-grained control of the formatting output.
 
 ### Json.**JsonParseError**
 
@@ -571,7 +572,7 @@ Examples:
 
 ```grain
 assert toString(
-  JsonObject([("currency", JsonString("€")), ("price", JsonNumber(99.9))]
+  JsonObject([("currency", JsonString("€")), ("price", JsonNumber(99.9))])
 ) == Ok("{\"currency\":\"€\",\"price\":99.9}")
 ```
 

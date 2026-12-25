@@ -300,7 +300,7 @@ assert 2L - 1L == 1L
 <tr><th>version</th><th>changes</th></tr>
 </thead>
 <tbody>
-<tr><td><code>0.2.0</code></td><td>Originally named `*`</td></tr>
+<tr><td><code>0.2.0</code></td><td>Originally named `mul`</td></tr>
 </tbody>
 </table>
 </details>

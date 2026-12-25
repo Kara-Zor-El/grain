@@ -2,7 +2,7 @@
 title: Vector
 ---
 
-A low level resizeable array implementation.
+A low level resizable array implementation.
 
 ## Types
 
@@ -14,7 +14,7 @@ Type declarations included in the Vector module.
 type Vector<a>
 ```
 
-A resizeable array.
+A resizable array.
 
 ## Values
 
@@ -71,7 +71,7 @@ pop: (vector: Vector<a>) => a
 
 Removes the last element from the vector.
 
-This function does not do a bounds check, it is the callers responsibility
+This function does not do a bounds check, it is the caller's responsibility
 to ensure the vector is not empty before calling this function.
 
 Parameters:

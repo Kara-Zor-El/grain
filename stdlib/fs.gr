@@ -618,7 +618,7 @@ provide let createDir = (baseDirPath=None, path) => {
  *
  * @param linkContents: The path to store into the link
  * @param targetBaseDirPath: The path to the directory in which the target path resolution starts
- * @param targetPath: The path to the target of the link
+ * @param targetPath: The path to the new symbolic link will be stored at
  * @returns `Ok(void)` if the operation succeeds, `Err(err)` if a file system error or relativization error is encountered
  *
  * @since v0.7.0
@@ -877,12 +877,14 @@ let rec copyRecursive = (
  * Copies a file or directory.
  *
  * @param copyMode: The type of copy to perform; `CopyFile` by default
- * @param followSymlink: Whether to follow symlinks or not; if `true` then the stats of a valid symlink's underlying file will be returned. `true` by default
+ * @param followSymlink: Whether to follow symlinks or not; `true` by default
  * @param sourceBaseDirPath: The path to the directory in which the source path resolution starts
  * @param sourcePath: The path of the file or directory to copy
  * @param targetBaseDirPath: The path to the directory in which the target path resolution starts
  * @param targetPath: The path to copy the file or directory to
  * @returns `Ok(void)` if the operation succeeds, `Err(err)` if a file system error is encountered
+ * 
+ * @since v0.7.0
  */
 provide let copy = (
   copyMode=CopyFile,

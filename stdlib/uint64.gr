@@ -74,10 +74,10 @@ provide let fromInt64 = (number: Int64) => {
 }
 
 /**
- * Interprets a Float64 as an Uint64.
+ * Interprets a Float64 as a Uint64.
  *
  * @param value: The value to convert
- * @returns The Float64 interpreted as an Uint64
+ * @returns The Float64 interpreted as a Uint64
  *
  * @example assert Uint64.reinterpretFloat64(1.0d) == 4607182418800017408uL
  * @example assert Uint64.reinterpretFloat64(-1.0d) == 13830554455654793216uL

@@ -1848,7 +1848,7 @@ provide let (<<) = (value: Number, amount: Number) => {
 }
 
 /**
- * Shifts the bits of the value right by the given number of bits, preserving the sign bit.
+ * Shifts the bits of the value right by the given number of bits.
  *
  * @param value: The value to shift
  * @param amount: The amount to shift by
@@ -1957,7 +1957,7 @@ provide let (^) = (value1: Number, value2: Number) => {
 }
 
 /**
- * Shifts the bits of the value right by the given number of bits.
+ * Shifts the bits of the value right by the given number of bits, preserving the sign bit.
  *
  * @param value: The value to shift
  * @param amount: The amount to shift by

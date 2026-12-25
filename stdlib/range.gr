@@ -147,6 +147,17 @@ provide let map = (fn, range) => {
   result
 }
 
+/**
+ * Utilities for working with inclusive ranges.
+ *
+ * An inclusive range represents an interval—a set of values with a beginning and an end.
+ * 
+ * @example
+ * from "@std/range" include Range
+ * use Range.{ Inclusive }
+ * 
+ * @since v0.6.0
+ */
 provide module Inclusive {
   /**
    * Checks if the given value is within the range.

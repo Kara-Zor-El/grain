@@ -331,7 +331,7 @@ Parameters:
 | -------------------- | ------------------- | -------------------------------------------------------------------- |
 | `linkContents`       | `Path.Path`         | The path to store into the link                                      |
 | `?targetBaseDirPath` | `Option<Path.Path>` | The path to the directory in which the target path resolution starts |
-| `targetPath`         | `Path.Path`         | The path to the target of the link                                   |
+| `targetPath`         | `Path.Path`         | The path to the new symbolic link will be stored at                  |
 
 Returns:
 
@@ -424,6 +424,11 @@ Returns:
 
 ### Fs.**copy**
 
+<details disabled>
+<summary tabindex="-1">Added in <code>0.7.0</code></summary>
+No other changes yet.
+</details>
+
 ```grain
 copy:
   (?copyMode: CopyMode, ?followSymlink: Bool,
@@ -436,14 +441,14 @@ Copies a file or directory.
 
 Parameters:
 
-| param                | type                | description                                                                                                                          |
-| -------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| `?copyMode`          | `CopyMode`          | The type of copy to perform; `CopyFile` by default                                                                                   |
-| `?followSymlink`     | `Bool`              | Whether to follow symlinks or not; if `true` then the stats of a valid symlink's underlying file will be returned. `true` by default |
-| `?sourceBaseDirPath` | `Option<Path.Path>` | The path to the directory in which the source path resolution starts                                                                 |
-| `sourcePath`         | `Path.Path`         | The path of the file or directory to copy                                                                                            |
-| `?targetBaseDirPath` | `Option<Path.Path>` | The path to the directory in which the target path resolution starts                                                                 |
-| `targetPath`         | `Path.Path`         | The path to copy the file or directory to                                                                                            |
+| param                | type                | description                                                          |
+| -------------------- | ------------------- | -------------------------------------------------------------------- |
+| `?copyMode`          | `CopyMode`          | The type of copy to perform; `CopyFile` by default                   |
+| `?followSymlink`     | `Bool`              | Whether to follow symlinks or not; `true` by default                 |
+| `?sourceBaseDirPath` | `Option<Path.Path>` | The path to the directory in which the source path resolution starts |
+| `sourcePath`         | `Path.Path`         | The path of the file or directory to copy                            |
+| `?targetBaseDirPath` | `Option<Path.Path>` | The path to the directory in which the target path resolution starts |
+| `targetPath`         | `Path.Path`         | The path to copy the file or directory to                            |
 
 Returns:
 

@@ -53,7 +53,7 @@ Returns:
 Examples:
 
 ```grain
-Bytes.make(0) == b"""
+Bytes.make(0) == b""
 ```
 
 ```grain
@@ -234,9 +234,9 @@ Parameters:
 
 Returns:
 
-| type    | description                              |
-| ------- | ---------------------------------------- |
-| `Bytes` | A byte sequence with of the copied bytes |
+| type    | description                                 |
+| ------- | ------------------------------------------- |
+| `Bytes` | A byte sequence containing the copied bytes |
 
 Throws:
 
@@ -269,11 +269,11 @@ A positive number represents bytes to add, while a negative number represents by
 
 Parameters:
 
-| param   | type     | description                                  |
-| ------- | -------- | -------------------------------------------- |
-| `left`  | `Number` | The number of uninitialized bytes to prepend |
-| `right` | `Number` | The number of uninitialized bytes to append  |
-| `bytes` | `Bytes`  | The byte sequence get a subset of bytes from |
+| param   | type     | description                                      |
+| ------- | -------- | ------------------------------------------------ |
+| `left`  | `Number` | The number of uninitialized bytes to prepend     |
+| `right` | `Number` | The number of uninitialized bytes to append      |
+| `bytes` | `Bytes`  | The byte sequence to take a subset of bytes from |
 
 Returns:
 
@@ -330,7 +330,7 @@ Examples:
 
 ```grain
 let bytes = Bytes.make(5)
-Bytes.move(0, 0, 5, b"\x48\x64\x6c\x6f\x20\x57\x6f\x72\x6c\x64", bytes)
+Bytes.move(0, 0, 5, b"\x48\x65\x6c\x6c\x6f\x20\x57\x6f\x72\x6c\x64", bytes)
 assert Bytes.toString(bytes) == "Hello"
 ```
 
@@ -386,7 +386,7 @@ assert Bytes.toString(Bytes.concat(helloBytes, worldBytes)) == "Hello World"
 fill: (value: Uint8, bytes: Bytes) => Void
 ```
 
-Replaces all bytes in a byte sequnce with the new value provided.
+Replaces all bytes in a byte sequence with the new value provided.
 
 Parameters:
 

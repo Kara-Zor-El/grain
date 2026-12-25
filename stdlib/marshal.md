@@ -112,9 +112,9 @@ Parameters:
 
 Returns:
 
-| type                | description        |
-| ------------------- | ------------------ |
-| `Result<a, String>` | An in-memory value |
+| type                | description                                        |
+| ------------------- | -------------------------------------------------- |
+| `Result<a, String>` | A result containing an in-memory value or an error |
 
 Examples:
 

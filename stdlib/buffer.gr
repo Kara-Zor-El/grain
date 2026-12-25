@@ -689,7 +689,7 @@ provide let getUint8 = (index, buffer) => {
  * @example
  * let buf = Buffer.make(32)
  * Buffer.addString("Hello World", buf)
- * Buffer.setUint8(4us, buf)
+ * Buffer.setUint8(0, 4us, buf)
  * assert Buffer.getUint8(0, buf) == 4us
  *
  * @deprecated Use `Bytes` instead of `Buffer` for set operations.
@@ -848,7 +848,7 @@ provide let setUint16 = (index, value, buffer) => {
  *
  * @example
  * let buf = Buffer.make(0)
- * Buffer.addUint16(0, 2uS, buf)
+ * Buffer.addUint16(2uS, buf)
  * assert Buffer.getUint16(0, buf) == 2uS
  *
  * @since v0.6.0
@@ -1104,7 +1104,7 @@ provide let getInt64 = (index, buffer) => {
  * @deprecated Use `Bytes` instead of `Buffer` for set operations.
  *
  * @since v0.4.0
- * @history v0.7.1: Deprecated in favor of `Bytes.setInt64
+ * @history v0.7.1: Deprecated in favor of `Bytes.setInt64`
  */
 provide let setInt64 = (index, value, buffer) => {
   checkIsIndexInBounds(index, _64BIT_LEN, buffer)
@@ -1114,7 +1114,7 @@ provide let setInt64 = (index, value, buffer) => {
 /**
  * Appends a signed 64-bit integer to a buffer.
  *
- * @param value: The value to set
+ * @param value: The value to append to the buffer
  * @param buffer: The buffer to mutate
  *
  * @example

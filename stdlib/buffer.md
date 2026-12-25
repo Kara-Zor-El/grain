@@ -888,7 +888,7 @@ Examples:
 ```grain
 let buf = Buffer.make(32)
 Buffer.addString("Hello World", buf)
-Buffer.setUint8(4us, buf)
+Buffer.setUint8(0, 4us, buf)
 assert Buffer.getUint8(0, buf) == 4us
 ```
 
@@ -1172,7 +1172,7 @@ Examples:
 
 ```grain
 let buf = Buffer.make(0)
-Buffer.addUint16(0, 2uS, buf)
+Buffer.addUint16(2uS, buf)
 assert Buffer.getUint16(0, buf) == 2uS
 ```
 
@@ -1580,7 +1580,7 @@ assert Buffer.getInt64(0, buf) == 1L
 <tr><th>version</th><th>changes</th></tr>
 </thead>
 <tbody>
-<tr><td><code>0.7.1</code></td><td>Deprecated in favor of `Bytes.setInt64</td></tr>
+<tr><td><code>0.7.1</code></td><td>Deprecated in favor of `Bytes.setInt64`</td></tr>
 </tbody>
 </table>
 </details>
@@ -1631,10 +1631,10 @@ Appends a signed 64-bit integer to a buffer.
 
 Parameters:
 
-| param    | type     | description          |
-| -------- | -------- | -------------------- |
-| `value`  | `Int64`  | The value to set     |
-| `buffer` | `Buffer` | The buffer to mutate |
+| param    | type     | description                       |
+| -------- | -------- | --------------------------------- |
+| `value`  | `Int64`  | The value to append to the buffer |
+| `buffer` | `Buffer` | The buffer to mutate              |
 
 Examples:
 

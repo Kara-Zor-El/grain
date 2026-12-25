@@ -60,7 +60,7 @@ let checkIndexIsInBounds = (i, byteSize, max) => {
  * @param size: The number of bytes to store
  * @returns The new byte sequence
  *
- * @example Bytes.make(0) == b"""
+ * @example Bytes.make(0) == b""
  * @example Bytes.make(1) == b"\x00"
  *
  * @since v0.3.2
@@ -171,7 +171,7 @@ provide let copy = (bytes: Bytes) => {
  * @param start: The start index
  * @param length: The number of bytes to include after the starting index
  * @param bytes: The byte sequence to copy from
- * @returns A byte sequence with of the copied bytes
+ * @returns A byte sequence containing the copied bytes
  *
  * @throws InvalidArgument(String): When `start + length` is greater than the bytes size
  *
@@ -210,7 +210,7 @@ provide let slice = (start: Number, length: Number, bytes: Bytes) => {
  *
  * @param left: The number of uninitialized bytes to prepend
  * @param right: The number of uninitialized bytes to append
- * @param bytes: The byte sequence get a subset of bytes from
+ * @param bytes: The byte sequence to take a subset of bytes from
  * @returns A resized byte sequence
  *
  * @throws InvalidArgument(String): When the new size is negative
@@ -271,7 +271,7 @@ provide let resize = (left: Number, right: Number, bytes: Bytes) => {
  *
  * @example
  * let bytes = Bytes.make(5)
- * Bytes.move(0, 0, 5, b"\x48\x64\x6c\x6f\x20\x57\x6f\x72\x6c\x64", bytes)
+ * Bytes.move(0, 0, 5, b"\x48\x65\x6c\x6c\x6f\x20\x57\x6f\x72\x6c\x64", bytes)
  * assert Bytes.toString(bytes) == "Hello"
  *
  * @since v0.3.2
@@ -330,7 +330,7 @@ provide let concat = (bytes1: Bytes, bytes2: Bytes) => {
 }
 
 /**
- * Replaces all bytes in a byte sequnce with the new value provided.
+ * Replaces all bytes in a byte sequence with the new value provided.
  *
  * @param value: The value replacing each byte
  * @param bytes: The byte sequence to update
